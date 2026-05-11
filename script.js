@@ -9,20 +9,7 @@ function checkPassword() {
     let regexNumber = /[0-9]/;
     let regexSpecial = /[@$!%*?&]/;
 
-    if(password.length < 6){# Password Strength Analyzer
-
-This project checks the strength of a password.
-
-## Features
-- Check password length
-- Detect uppercase and lowercase letters
-- Detect numbers and special characters
-- Show Weak, Medium, or Strong password
-
-## Technologies Used
-- HTML
-- CSS
-- JavaScript
+    if(password.length < 6){
         strength = "Weak Password";
     }
     else if(
